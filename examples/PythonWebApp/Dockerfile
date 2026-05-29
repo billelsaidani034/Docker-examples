@@ -1,4 +1,4 @@
-FROM ubuntu
+dFROM ubuntu
 WORKDIR /app
 COPY requirements.txt /app/
 COPY devops /app/
